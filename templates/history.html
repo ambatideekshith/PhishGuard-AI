@@ -1,0 +1,21 @@
+<h1>
+Scan History
+</h1>
+
+
+{% for scan in scans %}
+
+
+<p>
+
+{{scan.url}}
+
+-
+
+{{scan.result}}
+
+
+</p>
+
+
+{% endfor %}

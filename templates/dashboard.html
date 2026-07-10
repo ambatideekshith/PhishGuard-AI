@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>PhishGuard AI</title>
+
+<link 
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+</head>
+
+
+<body class="container mt-5">
+
+
+<h1>
+🛡 PhishGuard AI SOC Dashboard
+</h1>
+
+<p>
+AI Powered Phishing Analysis Platform
+</p>
+
+
+<hr>
+
+
+<!-- URL SCANNER -->
+
+
+<h3>
+🌐 URL Phishing Scanner
+</h3>
+
+
+<form action="/scan" method="POST">
+
+
+<input 
+class="form-control"
+type="text"
+name="url"
+placeholder="Enter suspicious URL"
+required>
+
+
+<br>
+
+
+<button class="btn btn-danger">
+
+Analyze URL
+
+</button>
+
+
+</form>
+
+
+<hr>
+
+
+
+<!-- EMAIL HEADER ANALYZER -->
+
+
+<h3>
+📧 Email Header Analyzer
+</h3>
+
+
+<form action="/email" method="POST">
+
+
+<textarea
+
+class="form-control"
+
+name="header"
+
+rows="8"
+
+placeholder="Paste full email header here"
+
+required>
+
+</textarea>
+
+
+<br>
+
+
+<button class="btn btn-warning">
+
+Analyze Email Header
+
+</button>
+
+
+</form>
+
+
+<hr>
+
+
+
+<!-- QR SCANNER -->
+
+
+<h3>
+📱 QR Phishing Detector</h3>
+
+
+<form 
+
+action="/qr"
+
+method="POST"
+
+enctype="multipart/form-data">
+
+
+<input 
+
+class="form-control"
+
+type="file"
+
+name="qr"
+
+accept="image/*"
+
+required>
+
+
+<br>
+
+
+<button class="btn btn-primary">
+
+Scan QR Code
+
+</button>
+
+
+</form>
+
+
+<hr>
+
+
+<a href="/history">
+
+<button class="btn btn-dark">
+
+View Scan History
+
+</button>
+
+</a>
+
+
+</body>
+
+</html>
